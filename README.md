@@ -4,6 +4,9 @@ Responsive, production-quality **Next.js** web application built for the **Tarum
 
 ---
 
+## Website is live at: [https://tarum-frontend.vercel.app/](https://tarum-frontend.vercel.app/)
+
+
 ## Screenshots
 
 ### Submission 1 — Main Reference Design (`/` & `/reference`)
